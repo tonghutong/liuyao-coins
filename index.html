@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>六爻 · 三钱排卦</title><link rel="stylesheet" href="style.css"><script src="core.js" defer></script><script src="app.js" defer></script></head>
+<body><main>
+  <p class="eyebrow">易学工具 / 离线排卦</p>
+  <h1>六爻 · 三钱排卦</h1>
+  <p class="intro">从初爻到上爻依次起六次。可以模拟投币，也可以记录你亲手投出的结果。</p>
+  <section class="panel" aria-labelledby="start">
+    <h2 id="start">起卦</h2>
+    <p class="small">先约定两面：阳面计 3，阴面计 2。三枚合计 6 老阴、7 少阳、8 少阴、9 老阳；6 和 9 是动爻。</p>
+    <div class="box" id="lines"></div>
+    <div class="buttons"><button id="toss" type="button">投下一爻</button><button id="all" type="button" class="light">随机起全卦</button><button id="reset" type="button" class="quiet">清空</button></div>
+    <p id="status" role="status" aria-live="polite" class="small">等待初爻，从下往上起卦。</p>
+  </section>
+  <section class="panel" aria-labelledby="view">
+    <h2 id="view">卦象</h2>
+    <p id="hint" class="small">填齐六爻后显示本卦、动爻和变卦。</p>
+    <div class="results" id="results"></div>
+  </section>
+  <footer>本页只演示三钱起卦与阴阳变爻，不提供纳甲、六亲、世应、日月旺衰或断卦。传统文化工具不等于可验证的预测，也不宜作为医疗、投资等决策依据。所有操作只在本机浏览器运行。</footer>
+</main></body></html>
